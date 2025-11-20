@@ -110,7 +110,7 @@
   fn pat<M>(meow: &mut M) where M: Cat { feed(meow); }
   ```
   ```rust
-  fn pat(meow: &mut dyn M) { feed(meow); }
+  fn pat(meow: &mut dyn Cat) { feed(meow); }
   ```
 
   #v(2em)
@@ -289,7 +289,7 @@ const fn test<T: ~const Tr>(v: T) {
   #show: later
   #show: later
 
-  Compiler dev guide#footnote[https://rustc-dev-guide.rust-lang.org/effects.html] & "Extending Rust's Effect System" by Yoshua Wuyts#footnote[https://blog.yoshuawuyts.com/extending-rusts-effect-system/]
+  Compiler dev guide#footnote(numbering: n => "1")[https://rustc-dev-guide.rust-lang.org/effects.html] & "Extending Rust's Effect System" by Yoshua Wuyts#footnote(numbering: n => "2")[https://blog.yoshuawuyts.com/extending-rusts-effect-system/]
 
   #show: later
 
